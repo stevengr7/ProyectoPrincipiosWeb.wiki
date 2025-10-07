@@ -1,6 +1,6 @@
-# 🧮 Evaluación del Proyecto CineWebAPP
+#  Evaluación del Proyecto CineWebAPP
 
-## 📅 Iteración 1 – 42%
+## Iteración 1 – 42%
 
 | Entrega | Tipo | Porcentaje |
 |----------|------|-------------|
@@ -11,7 +11,7 @@
 
 ---
 
-## 📅 Iteración 2 – 28%
+## Iteración 2 – 28%
 
 | Entrega | Tipo | Porcentaje |
 |----------|------|-------------|
