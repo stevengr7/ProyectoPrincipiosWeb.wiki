@@ -40,4 +40,4 @@ Durante la planeación del equipo **UniandinosCinéfilos**, se distribuyeron las
 ---
 
 
-📘 *Última actualización: Octubre 2025*
+
