@@ -1,6 +1,6 @@
 # 🎬 CineWebAPP
 
-> Proyecto académico - Conceptos básicos de Ingeniería de Software para la Web  
+> Proyecto académico - Curso **Conceptos básicos de Ingeniería de Software para la Web**  
 > Equipo **UniandinosCinéfilos**
 
 ---
@@ -20,10 +20,10 @@
 
 ---
 
-##  Arquitectura del sistema
+## 🧱 Arquitectura del sistema
 - [Estructura general](./Arquitectura.md)
-- _Diagrama del modelo conceptual_ (🧩 próximamente)
-- _Diseño de componentes front-end_ (Pendiente)
+- [🧩 Modelo conceptual](./ModeloConceptual.md)
+- _Diseño de componentes front-end_ (💻 futura sección)
 
 > 🔗 Incluye detalles del backend, frontend y modelo de datos.
 
@@ -36,7 +36,7 @@
 
 ---
 
-## 📚 Información del equipo
+## 👥 Información del equipo
 - **Equipo:** UniandinosCinéfilos  
 - **Integrantes:**  
   - Carlos Ortiz (líder)  
@@ -49,8 +49,6 @@
 ## 🧩 Recursos adicionales
 - [Repositorio Frontend](https://github.com/stevengr7/ProyectoPrincipiosWeb)
 - [API REST Backend](https://github.com/MISW-4104-Web/BackArte7)
-
-> 🔗 Documentación técnica, endpoints y repositorios del curso.
 
 ---
 
