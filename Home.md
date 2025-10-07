@@ -1,4 +1,4 @@
-# 🎥 Proyecto CineWebAPP
+#  Proyecto CineWebAPP
 
 Bienvenido a la wiki oficial del proyecto **CineWebAPP**, desarrollado como parte del curso **Conceptos básicos de ingeniería de software para la web** (MISW-4104).
 
@@ -7,14 +7,14 @@ El propósito principal de esta wiki es centralizar toda la información técnic
 
 ---
 
-## 🧩 Información general del curso
+##  Información general del curso
 
 Este curso gira alrededor del desarrollo de una aplicación web real, integrando buenas prácticas de ingeniería de software, trabajo colaborativo, despliegue continuo y documentación técnica.  
 Cada equipo desarrolla un producto funcional en iteraciones, aplicando principios de desarrollo web con **Angular**, **TypeScript** y un **API REST en NestJS**.
 
 ---
 
-## 👥 Equipo de trabajo
+##  Equipo de trabajo
 
 | Apellidos | Nombres | Email | Usuario GitHub | ¿Es líder? |
 |------------|----------|--------|----------------|-------------|
@@ -28,7 +28,7 @@ Cada equipo desarrolla un producto funcional en iteraciones, aplicando principio
 
 ---
 
-## 🚀 Estructura de la wiki
+##  Estructura de la wiki
 
 | Sección | Descripción |
 |----------|--------------|
@@ -39,7 +39,7 @@ Cada equipo desarrolla un producto funcional en iteraciones, aplicando principio
 
 ---
 
-## 📅 Iteraciones del curso
+## Iteraciones del curso
 
 El proyecto se desarrollará en **2 iteraciones**, siguiendo la estructura académica del curso:
 
@@ -50,7 +50,7 @@ El proyecto se desarrollará en **2 iteraciones**, siguiendo la estructura acad�
 
 ---
 
-## 🧠 Propósito general
+##  Propósito general
 
 El proyecto busca que los estudiantes adquieran experiencia práctica en:
 - Diseño de arquitectura front-back integrando API REST.  
