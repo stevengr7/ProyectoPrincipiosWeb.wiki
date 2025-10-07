@@ -41,7 +41,8 @@ El siguiente diagrama representa las entidades principales del dominio de **Cine
 así como sus relaciones y cardinalidades entre películas, personas, géneros, reseñas y plataformas.
 
 
-![Diagrama Conceptual CineWebAPP](<img width="1133" height="764" alt="diagrama_conceptual" src="https://github.com/user-attachments/assets/f92665bc-4184-4f12-ba95-e3d0335596b4" />)
+Diagrama Conceptual CineWebAPP
+<img width="1133" height="764" alt="diagrama_conceptual" src="https://github.com/user-attachments/assets/f92665bc-4184-4f12-ba95-e3d0335596b4" />
 
 
 ---
