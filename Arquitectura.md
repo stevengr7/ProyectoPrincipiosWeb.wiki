@@ -1,6 +1,6 @@
-# 🧱 Arquitectura del Sistema
+# Arquitectura del Sistema
 
-## 🗄️ Backend (API REST)
+## Backend (API REST)
 
 El backend utilizado en el proyecto **CineWebAPP** corresponde a un servicio REST previamente desarrollado y provisto por el curso.
 
@@ -22,7 +22,7 @@ El backend utilizado en el proyecto **CineWebAPP** corresponde a un servicio RES
 
 ---
 
-## 💻 Frontend
+##  Frontend
 
 El frontend es desarrollado con **Angular** y **TypeScript**, integrando librerías de estilo y notificaciones:
 
@@ -34,13 +34,12 @@ El frontend es desarrollado con **Angular** y **TypeScript**, integrando librer�
 
 ---
 
-## 🧩 Modelo Conceptual
+## Modelo Conceptual
 
 El modelo de datos y las relaciones del sistema se documentan por separado para facilitar su lectura y análisis.  
 Puedes consultarlo aquí:
 
-➡️ [Ver Diagrama Conceptual del Sistema](./ModeloConceptual.md)
+[Ver Diagrama Conceptual del Sistema](./ModeloConceptual.md)
 
 ---
 
-📘 *Última actualización: Octubre 2025*
