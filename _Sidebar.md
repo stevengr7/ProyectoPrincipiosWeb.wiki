@@ -18,7 +18,10 @@
 ## Historias de Usuario
 - [Historias de Usuario](./HU)
 
+---
 
+## Prototipo Página Principal
+- [Prototipo Página Principal](./PaginaPrincipal)
 
 ---
 
