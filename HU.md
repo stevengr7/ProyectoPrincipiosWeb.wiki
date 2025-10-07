@@ -20,7 +20,7 @@ Durante la sesión de planeación del equipo **UniandinosCinéfilos**, se discut
 | HU09| Consultar el listado de plataformas                       | Listar plataformas disponibles donde hay películas.                                                       | **Andrés Rey**  | **Carlos Ortiz** |
 | HU10| Consultar la información detallada de una plataforma      | Ver detalle de plataforma con películas disponibles en ella.                                             | **Carlos Ortiz**| **Andrés Rey**   |
 
-> Se repartieron las historias de consulta alternando dominios (actores, directores, géneros, películas y plataformas) para balancear la complejidad.
+
 
 ---
 
