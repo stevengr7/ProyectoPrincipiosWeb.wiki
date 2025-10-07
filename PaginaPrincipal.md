@@ -14,7 +14,7 @@ La elaboración se realizó en **[app.diagrams.net](https://app.diagrams.net)** 
 
 ---
 
-## 🖥️ Prototipo individual (Steven Garzón)
+##  Prototipo individual (Steven Garzón)
 
 El siguiente diseño muestra la estructura base de la página principal de **CineWebAPP**.  
 Incluye la barra de navegación, el encabezado principal, los listados de películas y las secciones destacadas.
@@ -24,7 +24,7 @@ Incluye la barra de navegación, el encabezado principal, los listados de pelíc
 
 ---
 
-## 🤝 Prototipo consolidado del equipo
+##  Prototipo consolidado del equipo
 
 
 Pendiente
