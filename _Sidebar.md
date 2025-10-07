@@ -6,13 +6,13 @@
 ---
 
 ## 🏠 Inicio
-- [Resumen del proyecto](./Home.md)
-- [Enunciado general](./Enunciado.md)
+- [Resumen del proyecto](./Home)
+- [Enunciado general](./Enunciado)
 
 ---
 
 ## 🚀 Lanzamientos
-- [Iteración 1](./Lanzamiento_Iteracion_1.md)
+- [Iteración 1](./LanzamientoIteracion1)
 - _Iteración 2_ (📅 próximamente)
 - _Iteración 3_ (📅 futura expansión)
 
@@ -21,8 +21,8 @@
 ---
 
 ## 🧱 Arquitectura del sistema
-- [Estructura general](./Arquitectura.md)
-- [🧩 Modelo conceptual](./ModeloConceptual.md)
+- [Estructura general](./Arquitectura)
+- [🧩 Modelo conceptual](./ModeloConceptual)
 - _Diseño de componentes front-end_ (💻 futura sección)
 
 > 🔗 Incluye detalles del backend, frontend y modelo de datos.
@@ -30,7 +30,7 @@
 ---
 
 ## 🧮 Evaluación y entregas
-- [Criterios de evaluación](./Evaluacion.md)
+- [Criterios de evaluación](./Evaluacion)
 - _Rubricas detalladas_ (📋 próximamente)
 - _Avances semanales_ (📅 futura sección)
 
