@@ -39,9 +39,9 @@ El frontend es desarrollado con **Angular** y **TypeScript**, integrando librer�
 El siguiente diagrama representa las entidades principales del dominio de **CineWebAPP**,  
 así como sus relaciones y cardinalidades entre películas, personas, géneros, reseñas y plataformas.
 
-> 📍 Ruta de la imagen: `/docs/images/diagrama_conceptual.png`
 
-![Diagrama Conceptual CineWebAPP](./images/diagrama_conceptual.png)
+![Diagrama Conceptual CineWebAPP](https://github.com/stevengr7/ProyectoPrincipiosWeb/docs/images/diagrama_conceptual.png)
+
 
 ---
 
