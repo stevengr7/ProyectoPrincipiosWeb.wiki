@@ -1,19 +1,19 @@
-# 🧩 Diagrama Conceptual del Sistema
+#  Diagrama Conceptual del Sistema
 
 El siguiente diagrama representa las entidades principales del dominio de **CineWebAPP**,  
 así como sus relaciones y cardinalidades entre películas, personas, géneros, reseñas y plataformas.
 
 ---
 
-## 🎞️ Diagrama Conceptual
+##  Diagrama Conceptual
 
 <img width="1133" height="764" alt="diagrama_conceptual" src="https://github.com/user-attachments/assets/f92665bc-4184-4f12-ba95-e3d0335596b4" />
 
-> 💡 El diagrama se almacena en el repositorio y también puede visualizarse desde GitHub mediante la vista RAW o los assets adjuntos.
+
 
 ---
 
-## 📘 Descripción de las entidades
+##  Descripción de las entidades
 
 | Entidad | Descripción |
 |----------|--------------|
@@ -28,4 +28,3 @@ así como sus relaciones y cardinalidades entre películas, personas, géneros, 
 
 ---
 
-📘 *Última actualización: Octubre 2025*
