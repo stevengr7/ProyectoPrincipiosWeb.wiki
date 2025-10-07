@@ -19,9 +19,7 @@
 - [Historias de Usuario](./HU)
 )
 
-> 💡 Cada iteración incluye: historias de usuario, planeación, asignaciones y resultados.
 
->  Cada iteración incluirá: equipo, planeación, reglas y resultados.
 
 ---
 
