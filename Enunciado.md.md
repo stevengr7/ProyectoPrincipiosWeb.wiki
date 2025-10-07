@@ -1,11 +1,11 @@
-# 🎬 Enunciado del Proyecto CineWebAPP
+#  Enunciado del Proyecto CineWebAPP
 
 Este proyecto corresponde al trabajo práctico del curso **Conceptos básicos de ingeniería de software para la web**.  
 Los estudiantes desarrollarán una aplicación web que integre un **frontend (Angular)** con un **backend REST (NestJS + PostgreSQL)**, bajo un esquema colaborativo en equipo.
 
 ---
 
-## 🧾 Descripción general
+##  Descripción general
 
 Un grupo de cinéfilos desea desarrollar una aplicación web que permita a los amantes del séptimo arte explorar las principales producciones cinematográficas.
 
@@ -24,7 +24,7 @@ De cada película se mostrará la siguiente información:
 
 ---
 
-## 👨‍🎬 Información adicional
+##  Información adicional
 
 - Se deberá mencionar, si es el caso, en cuáles plataformas está disponible para ser vista.  
 - De los **directores y actores** se podrá consultar:  
@@ -37,7 +37,7 @@ De cada película se mostrará la siguiente información:
 
 ---
 
-## ⭐ Reseñas de las películas
+##  Reseñas de las películas
 
 Cada película podrá tener múltiples reseñas, que incluirán:
 - Texto (máximo 1000 caracteres)  
@@ -46,7 +46,7 @@ Cada película podrá tener múltiples reseñas, que incluirán:
 
 ---
 
-## 📐 Modelo conceptual
+##  Modelo conceptual
 
 El modelo base del sistema está compuesto por las siguientes entidades:
 
@@ -63,5 +63,5 @@ El modelo base del sistema está compuesto por las siguientes entidades:
 
 ---
 
-📘 *Referencia:*  
+ *Referencia:*  
 Backend del curso disponible en [MISW-4104-Web/BackArte7](https://github.com/MISW-4104-Web/BackArte7)
