@@ -13,8 +13,13 @@
 
 ##  Lanzamientos
 - [Iteración 1](./LanzamientoIteracion1)
-- _Iteración 2_ (próximamente)
 
+
+## Historias de Usuario
+- [Historias de Usuario](./HU)
+)
+
+> 💡 Cada iteración incluye: historias de usuario, planeación, asignaciones y resultados.
 
 >  Cada iteración incluirá: equipo, planeación, reglas y resultados.
 
@@ -23,7 +28,7 @@
 ##  Arquitectura del sistema
 - [Estructura general](./Arquitectura)
 - [Modelo conceptual](./ModeloConceptual)
-- _Diseño de componentes front-end_ (proximamente)
+
 
 >  Incluye detalles del backend, frontend y modelo de datos.
 
