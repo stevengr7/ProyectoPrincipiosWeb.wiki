@@ -46,22 +46,5 @@ Cada película podrá tener múltiples reseñas, que incluirán:
 
 ---
 
-##  Modelo conceptual
-
-El modelo base del sistema está compuesto por las siguientes entidades:
-
-| Concepto | Descripción |
-|-----------|--------------|
-| **Movie** | Película |
-| **Person** | Clase abstracta para representar información de una persona |
-| **Actor** | Especialización de la clase Persona para un actor |
-| **Director** | Especialización de la clase Persona para un director |
-| **Genre** | Género de la película |
-| **Review** | Reseña asociada a una película |
-| **Platform** | Plataforma donde está disponible |
-| **YouTubeTrailer** | Tráiler de la película en YouTube |
-
----
-
  *Referencia:*  
 Backend del curso disponible en [MISW-4104-Web/BackArte7](https://github.com/MISW-4104-Web/BackArte7)
