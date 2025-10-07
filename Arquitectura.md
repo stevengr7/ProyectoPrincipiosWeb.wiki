@@ -1,6 +1,6 @@
-#  Arquitectura del Sistema
+# 🧱 Arquitectura del Sistema
 
-##  Backend (API REST)
+## 🗄️ Backend (API REST)
 
 El backend utilizado en el proyecto **CineWebAPP** corresponde a un servicio REST previamente desarrollado y provisto por el curso.
 
@@ -22,9 +22,9 @@ El backend utilizado en el proyecto **CineWebAPP** corresponde a un servicio RES
 
 ---
 
-##  Frontend
+## 💻 Frontend
 
-El frontend será desarrollado con **Angular** y **TypeScript**, integrando librerías de estilo y notificaciones:
+El frontend es desarrollado con **Angular** y **TypeScript**, integrando librerías de estilo y notificaciones:
 
 - **Bootstrap** para diseño responsivo  
 - **Toastr** para notificaciones interactivas  
@@ -33,16 +33,19 @@ El frontend será desarrollado con **Angular** y **TypeScript**, integrando libr
 [Proyecto CineWebAPP - Frontend](https://github.com/stevengr7/ProyectoPrincipiosWeb)
 
 ---
-##  Diagrama Conceptual del Sistema
+
+## 🧩 Diagrama Conceptual del Sistema
 
 El siguiente diagrama representa las entidades principales del dominio de **CineWebAPP**,  
 así como sus relaciones y cardinalidades entre películas, personas, géneros, reseñas y plataformas.
 
-![Diagrama Conceptual CineWebAPP](./docs/images/diagrama_conceptual.png)
+> 📍 Ruta de la imagen: `/docs/images/diagrama_conceptual.png`
+
+![Diagrama Conceptual CineWebAPP](./images/diagrama_conceptual.png)
 
 ---
 
-### Descripción de las entidades
+### 📘 Descripción de las entidades
 
 | Entidad | Descripción |
 |----------|--------------|
@@ -54,3 +57,7 @@ así como sus relaciones y cardinalidades entre películas, personas, géneros, 
 | **Review** | Contiene las reseñas asociadas a una película. |
 | **Platform** | Plataforma donde está disponible la película. |
 | **YouTubeTrailer** | Información sobre el tráiler en YouTube (nombre, canal, duración, URL). |
+
+---
+
+📘 *Última actualización: Octubre 2025*
