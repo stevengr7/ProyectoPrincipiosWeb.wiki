@@ -33,14 +33,24 @@ El frontend será desarrollado con **Angular** y **TypeScript**, integrando libr
 [Proyecto CineWebAPP - Frontend](https://github.com/stevengr7/ProyectoPrincipiosWeb)
 
 ---
+##  Diagrama Conceptual del Sistema
 
-##  Modelo conceptual
+El siguiente diagrama representa las entidades principales del dominio de **CineWebAPP**,  
+así como sus relaciones y cardinalidades entre películas, personas, géneros, reseñas y plataformas.
 
-El sistema está basado en las siguientes entidades principales:
+![Diagrama Conceptual CineWebAPP](./docs/images/diagrama_conceptual.png)
 
-- **Movie**
-- **Person (Actor / Director)**
-- **Genre**
-- **Review**
-- **Platform**
-- **YouTubeTrailer**
+---
+
+### Descripción de las entidades
+
+| Entidad | Descripción |
+|----------|--------------|
+| **Movie** | Representa una película con título, duración, país, fecha de estreno y popularidad. |
+| **Person** | Clase abstracta base para actores y directores. |
+| **Actor** | Especialización de `Person` que representa a los intérpretes de las películas. |
+| **Director** | Especialización de `Person` que representa a los directores de las películas. |
+| **Genre** | Define el género cinematográfico (comedia, drama, etc.). |
+| **Review** | Contiene las reseñas asociadas a una película. |
+| **Platform** | Plataforma donde está disponible la película. |
+| **YouTubeTrailer** | Información sobre el tráiler en YouTube (nombre, canal, duración, URL). |
