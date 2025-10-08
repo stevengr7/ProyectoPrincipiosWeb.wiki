@@ -21,6 +21,7 @@ Cada equipo desarrolla un producto funcional en iteraciones, aplicando principio
 | Ortiz | Carlos | cd.ortiz@uniandes.edu.co | [@cdof00](https://github.com/cdof00) | ✅ Sí |
 | Garzón | Steven | sr.garzon@uniandes.edu.co | [@stevengr7](https://github.com/stevengr7) | ❌ No |
 | Rey | Andrés | af.rey225@uniandes.edu.co | [@devrepomati](https://github.com/devrepomati) | ❌ No |
+| Melgarejo | Héctor | h.melgarejoa@uniandes.edu.co | [@HectorMelgarejo](https://github.com/HectorMelgarejo) | ❌ No |
 
 **Nombre del equipo:** UniandinosCinéfilos  
 **Repositorio principal:** [Proyecto CineWebAPP](https://github.com/stevengr7/ProyectoPrincipiosWeb)  
