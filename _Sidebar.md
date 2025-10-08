@@ -45,8 +45,9 @@
 - **Integrantes:**  
   - Carlos Ortiz (líder)  
   - Steven Garzón  
-  - Andrés Rey  
-- **Contacto:** cd.ortiz@uniandes.edu.co / sr.garzon@uniandes.edu.co / af.rey225@uniandes.edu.co
+  - Andrés Rey
+  - Héctor Melgarejo
+- **Contacto:** cd.ortiz@uniandes.edu.co / sr.garzon@uniandes.edu.co / af.rey225@uniandes.edu.co / h.melgarejoa@uniandes.edu.co
 
 ---
 
